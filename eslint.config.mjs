@@ -1,11 +1,25 @@
 import { defineConfig, globalIgnores } from 'eslint/config';
+import js from '@eslint/js';
+import eslintConfigPrettier from 'eslint-config-prettier/flat';
 import nextVitals from 'eslint-config-next/core-web-vitals';
-import prettier from 'eslint-config-prettier/flat';
 
 const eslintConfig = defineConfig([
+  js.configs.recommended,
   ...nextVitals,
-  prettier,
-  globalIgnores(['.next/**', 'out/**', 'build/**', 'lib/**', 'next-env.d.ts']),
+  eslintConfigPrettier,
+  globalIgnores(['.next/**', 'out/**', 'build/**', 'next-env.d.ts', '.github/**']),
+  {
+    rules: {
+      '@next/next/no-img-element': 'off',
+      'no-console': [
+        'error',
+        {
+          allow: ['error'],
+        },
+      ],
+      'no-nested-ternary': 'error',
+    },
+  },
 ]);
 
 export default eslintConfig;

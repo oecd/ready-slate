@@ -4,7 +4,7 @@
   "description": "ready-slate demo site",
   "scripts": {
     "lint": "eslint .",
-    "dev": "next dev --turbopack",
+    "dev": "next dev",
     "remove-out-folder": "rimraf ./out",
     "remove-next-folder": "rimraf \"./.next/!(cache)\"",
     "prebuild": "npm run remove-out-folder && npm run remove-next-folder",
@@ -27,23 +27,24 @@
     }
   },
   "devDependencies": {
-    "eslint": "9.39.4",
-    "eslint-config-next": "16.2.9",
-    "eslint-config-prettier": "^10.1.8",
+    "@eslint/js": "^10.0.1",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "eslint-config-prettier": "^10.2.0",
     "husky": "^9.1.7",
-    "prettier": "^3.8.4",
+    "prettier": "^3.10.3",
     "pretty-quick": "^4.2.2",
-    "rimraf": "^6.1.3",
-    "serve": "^14.2.6"
+    "rimraf": "^6.1.5",
+    "serve": "^14.2.8"
   },
   "dependencies": {
-    "@next/bundle-analyzer": "16.2.9",
-    "@oecd-pac/ready-slate": "^1.4.0",
-    "js-beautify": "^1.15.4",
-    "next": "16.2.9",
+    "@next/bundle-analyzer": "16.5.3",
+    "@oecd-pac/ready-slate": "^1.4.2",
+    "js-beautify": "^2.0.3",
+    "next": "16.5.3",
     "prop-types": "^15.8.1",
     "ramda": "^0.32.0",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

@@ -3,7 +3,8 @@
     "**/node_modules": true,
     "**/.next": true,
     "**/out": true,
-    "**/dist": true
+    "**/dist": true,
+    "lib": true
   },
   "editor.formatOnSave": true,
   "eslint.workingDirectories": [{ "mode": "auto" }]

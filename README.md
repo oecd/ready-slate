@@ -87,6 +87,8 @@ The RichText component comes with very neutral styling but if you wish to change
 
 Even though ready-slate is not directly "extensible", feel free to add new features to the code base and propose PRs.
 
+The repository contains two separate projects: the repository root is the demo site, and `lib/` is the published component package. Open the root folder and `lib/` as separate workspaces (for example, in separate VS Code windows) so each project uses its own settings, dependencies, and tooling. Run project commands from the corresponding folder.
+
 ### Publish to npm
 
 - Change the version in both `package.json` and `package-lock.json`: x.y.z
