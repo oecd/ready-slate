@@ -21,25 +21,18 @@
     "url": "https://github.com/oecd/ready-slate/issues"
   },
   "homepage": "https://github.com/oecd/ready-slate#readme",
-  "husky": {
-    "hooks": {
-      "pre-commit": "pretty-quick --staged"
-    }
-  },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "10.17.0",
     "eslint-config-next": "16.5.3",
     "eslint-config-prettier": "^10.2.0",
-    "husky": "^9.1.7",
     "prettier": "^3.10.3",
-    "pretty-quick": "^4.2.2",
     "rimraf": "^6.1.5",
     "serve": "^14.2.8"
   },
   "dependencies": {
     "@next/bundle-analyzer": "16.5.3",
-    "@oecd-pac/ready-slate": "^1.4.2",
+    "@oecd-pac/ready-slate": "^1.5.0",
     "js-beautify": "^2.0.3",
     "next": "16.5.3",
     "prop-types": "^15.8.1",
